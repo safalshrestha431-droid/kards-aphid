@@ -187,7 +187,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*KARDS - The WW2 Card Game · Updated 2026-12-04 · Shared under the MIT License*
+*KARDS - The WW2 Card Game · Updated 2026-12-05 · Shared under the MIT License*
 
 
-Updated 2026-12-04.
+Updated 2026-12-05.
